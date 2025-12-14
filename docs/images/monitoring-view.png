@@ -1,0 +1,85 @@
+<svg width="1280" height="720" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="1280" height="720" fill="#1a1a1a"/>
+  
+  <!-- Top Navigation Bar -->
+  <rect width="1280" height="60" fill="#2d2d2d"/>
+  <text x="20" y="38" font-family="Arial, sans-serif" font-size="20" fill="#ffffff" font-weight="bold">OnBoardTwin_Darkness</text>
+  
+  <!-- Sidebar -->
+  <rect x="0" y="60" width="250" height="660" fill="#252525"/>
+  <text x="20" y="100" font-family="Arial, sans-serif" font-size="16" fill="#888888">📊 Dashboard</text>
+  <text x="20" y="140" font-family="Arial, sans-serif" font-size="16" fill="#ffffff">📈 Monitoring</text>
+  <text x="20" y="180" font-family="Arial, sans-serif" font-size="16" fill="#888888">🔌 Connections</text>
+  
+  <!-- Main Content Area -->
+  <rect x="250" y="60" width="1030" height="660" fill="#1e1e1e"/>
+  
+  <!-- Title -->
+  <text x="280" y="100" font-family="Arial, sans-serif" font-size="24" fill="#ffffff" font-weight="bold">Real-Time Monitoring</text>
+  
+  <!-- Time Range Selector -->
+  <rect x="900" y="75" width="340" height="35" fill="#2d2d2d" rx="4"/>
+  <text x="920" y="98" font-family="Arial, sans-serif" font-size="14" fill="#aaaaaa">Last 24 Hours ▼</text>
+  
+  <!-- Large Chart 1 - Temperature -->
+  <rect x="280" y="130" width="960" height="250" fill="#2d2d2d" rx="8"/>
+  <text x="300" y="160" font-family="Arial, sans-serif" font-size="18" fill="#ffffff" font-weight="bold">Temperature Monitoring</text>
+  <text x="1180" y="160" font-family="Arial, sans-serif" font-size="14" fill="#00aaff">25.3°C</text>
+  
+  <!-- Grid lines -->
+  <line x1="300" y1="200" x2="1220" y2="200" stroke="#333333" stroke-width="1" stroke-dasharray="5,5"/>
+  <line x1="300" y1="260" x2="1220" y2="260" stroke="#333333" stroke-width="1" stroke-dasharray="5,5"/>
+  <line x1="300" y1="320" x2="1220" y2="320" stroke="#333333" stroke-width="1" stroke-dasharray="5,5"/>
+  
+  <!-- Temperature line -->
+  <polyline points="300,280 380,270 460,290 540,260 620,275 700,255 780,265 860,245 940,250 1020,240 1100,235 1180,230 1220,225" 
+            stroke="#00aaff" stroke-width="3" fill="none"/>
+  
+  <!-- Area fill under line -->
+  <polygon points="300,350 380,270 460,290 540,260 620,275 700,255 780,265 860,245 940,250 1020,240 1100,235 1180,230 1220,225 1220,350" 
+           fill="#00aaff" opacity="0.2"/>
+  
+  <!-- Axes -->
+  <line x1="300" y1="350" x2="1220" y2="350" stroke="#444444" stroke-width="2"/>
+  <line x1="300" y1="180" x2="300" y2="350" stroke="#444444" stroke-width="2"/>
+  
+  <!-- Y-axis labels -->
+  <text x="270" y="205" font-family="Arial, sans-serif" font-size="12" fill="#666666" text-anchor="end">30°C</text>
+  <text x="270" y="265" font-family="Arial, sans-serif" font-size="12" fill="#666666" text-anchor="end">25°C</text>
+  <text x="270" y="325" font-family="Arial, sans-serif" font-size="12" fill="#666666" text-anchor="end">20°C</text>
+  
+  <!-- Large Chart 2 - Pressure -->
+  <rect x="280" y="400" width="960" height="250" fill="#2d2d2d" rx="8"/>
+  <text x="300" y="430" font-family="Arial, sans-serif" font-size="18" fill="#ffffff" font-weight="bold">Pressure Monitoring</text>
+  <text x="1160" y="430" font-family="Arial, sans-serif" font-size="14" fill="#00ff88">101.3 kPa</text>
+  
+  <!-- Grid lines -->
+  <line x1="300" y1="470" x2="1220" y2="470" stroke="#333333" stroke-width="1" stroke-dasharray="5,5"/>
+  <line x1="300" y1="530" x2="1220" y2="530" stroke="#333333" stroke-width="1" stroke-dasharray="5,5"/>
+  <line x1="300" y1="590" x2="1220" y2="590" stroke="#333333" stroke-width="1" stroke-dasharray="5,5"/>
+  
+  <!-- Pressure line -->
+  <polyline points="300,520 380,530 460,525 540,535 620,528 700,540 780,530 860,545 940,535 1020,548 1100,540 1180,552 1220,545" 
+            stroke="#00ff88" stroke-width="3" fill="none"/>
+  
+  <!-- Area fill under line -->
+  <polygon points="300,620 380,530 460,525 540,535 620,528 700,540 780,530 860,545 940,535 1020,548 1100,540 1180,552 1220,545 1220,620" 
+           fill="#00ff88" opacity="0.2"/>
+  
+  <!-- Axes -->
+  <line x1="300" y1="620" x2="1220" y2="620" stroke="#444444" stroke-width="2"/>
+  <line x1="300" y1="450" x2="300" y2="620" stroke="#444444" stroke-width="2"/>
+  
+  <!-- Y-axis labels -->
+  <text x="270" y="475" font-family="Arial, sans-serif" font-size="12" fill="#666666" text-anchor="end">105</text>
+  <text x="270" y="535" font-family="Arial, sans-serif" font-size="12" fill="#666666" text-anchor="end">100</text>
+  <text x="270" y="595" font-family="Arial, sans-serif" font-size="12" fill="#666666" text-anchor="end">95</text>
+  
+  <!-- Status indicators -->
+  <circle cx="1230" y="680" r="6" fill="#00ff00"/>
+  <text x="1200" y="685" font-family="Arial, sans-serif" font-size="12" fill="#888888" text-anchor="end">Live</text>
+  
+  <!-- Timestamp -->
+  <text x="280" y="685" font-family="Arial, sans-serif" font-size="12" fill="#666666">Updated: 2025-12-14 13:47:30</text>
+</svg>
